@@ -1,5 +1,5 @@
 {
-    "name": "adldap2/adldap2-laravel",
+    "name": "sunder6218/adldap2-laravel",
     "description": "LDAP Authentication & Management for Laravel.",
     "keywords": [
         "adldap",
@@ -11,7 +11,7 @@
     "type": "project",
     "require": {
         "php": ">=7.1",
-        "adldap2/adldap2": "^10.1",
+        "sunder6218/adldap2": "^10.1",
         "illuminate/support": "^10.0|^11.0|^12.0|^13.0"
     },
     "require-dev": {
