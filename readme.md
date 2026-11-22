@@ -1,20 +1,3 @@
-<h3 align="center">
-<strong>:warning: Project No Longer Maintained :warning:</strong>
-</h3>
-
-<p align="center">
-Consider migrating to its direct replacement
-<a href="https://github.com/DirectoryTree/LdapRecord-Laravel" target="_blank" title="LdapRecord GitHub Repository">LdapRecord-Laravel</a>.
-</p>
-
-<p align="center">
-<strong>
-<a href="https://stevebauman.ca/why-ldap-record/">Read Why</a>
-</strong>
-</p>
-
-<hr/>
-
 <h1 align="center">Adldap2 - Laravel</h1>
 
 <p align="center">
@@ -36,6 +19,23 @@ Consider migrating to its direct replacement
     <span> · </span>
     <a href="http://adldap2.github.io/Adldap2-Laravel/">Documentation</a>
 </h4>
+
+## Compatibility
+
+| Component | Supported versions |
+| --------- | ------------------ |
+| Laravel   | 10, 11, 12, 13     |
+| PHP       | 7.1+ (up to and including 8.5) |
+
+> Each Laravel release has its own minimum PHP requirement (for example, Laravel 13 requires a newer PHP than Laravel 10). Composer will select a compatible combination for you.
+
+Install via composer:
+
+```bash
+composer require sunder6218/adldap2-laravel
+```
+
+## Features
 
 - **Authenticate LDAP users into your application.** Using the built-in authentication driver, easily allow
 LDAP users to log into your application and control which users can login via [Scopes](https://adldap2.github.io/Adldap2-Laravel/#/auth/setup?id=scopes) and [Rules](https://adldap2.github.io/Adldap2-Laravel/#/auth/setup?id=rules).
